@@ -1,0 +1,98 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Support - Serve Bhojya</title>
+  <link rel="stylesheet" href="stylestrucred.css" />
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <div class="logo">
+            <a href="index.html"><img src="logo-png.png2-removebg-preview.png" alt="Serve भोज्य Logo"></a>
+    <span>Serve भोज्य</span>
+  </div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="plans.html">Plans</a></li>
+      <li><a href="blogs.html">Blog</a></li>
+      <li><a href="#" class="active">Support</a></li>
+    </ul>
+  </nav>
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- Support Section -->
+<section class="support">
+  <div class="contact-info">
+    <h2>Get in touch today</h2>
+    <p>Say goodbye to the hassle of keeping paper receipts and cards for attendance! With our app, you can easily mark your attendance at your favorite restaurant every time you dine and earn rewards for being a loyal customer.</p>
+    <p>Email: <a href="mailto:Kaalservebhojya@gmail.com">Kaalservebhojya@gmail.com</a></p>
+    <p>Phone: <a href="tel:+918770467623,919691590165">+91 </a>8770467623,919691590165</p>
+    <p>Address: CRL Hieght Damkheda</p>
+    <p>Follow us on social media for updates and offers!</p>
+    <p>Facebook | Instagram | Twitter</p>
+    <button class="callback-btn" onclick="openModal()">Request for Callback</button>
+  </div>
+
+  <!-- Callback Modal -->
+  <div class="modal" id="callbackModal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+      <h2>Request a Callback</h2>
+      <form id="callbackForm">
+        <input type="text" id="callbackName" placeholder="Your Name" required />
+        <input type="tel" id="callbackPhone" placeholder="Phone Number" required />
+        <textarea id="callbackMessage" placeholder="Preferred time or message..." required></textarea>
+        <button type="submit">Send Request</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Contact Form -->
+  <div class="contact-form" id="contact">
+    <h3>Contact Us</h3>
+    <form id="contactForm">
+      <input type="text" id="contactName" placeholder="Full Name" required />
+      <input type="email" id="contactEmail" placeholder="Email Address" required />
+      <input type="tel" id="contactPhone" placeholder="Phone" required />
+      <input type="text" id="contactAddress" placeholder="Address" required />
+      <textarea id="contactMessage" placeholder="Message" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</section>
+
+<!-- Subscribe -->
+<div class="subscribe-section">
+  <h2>Subscribe for updates and offers!</h2>
+  <form class="subscribe-form">
+    <input type="email" placeholder="Your Email" required />
+    <button type="submit">Subscribe</button>
+  </form>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-content">
+    <p>&copy; 2025 Serve Bhojya. All rights reserved.</p>
+                            <h6><a href="https://nihalsportfolio11.netlify.app/"> CREATED BY NIHAL AHIRWAR</a></h6>
+
+  <div class="social-icons">
+                <a href="https://wa.me/918770467623"><img src="download.png" alt="whatsapp"></a>
+                <a href="https://www.google.com/search?q=servebhojya&oq=servebhojya&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIKCAEQABiABBiiBDIHCAIQABjvBTIHCAMQABjvBTIKCAQQABiABBiiBDIHCAUQABjvBdIBCTc1OTBqMGoxNagCCLACAfEFNyExM0bUNNU&sourceid=chrome&ie=UTF-8 "><img src="37106.png" alt="map"></a>
+                <a href="https://www.instagram.com/bhojya_serve877/"><img src="instagram-logo-instagram-icon-transparent-free-png.webp" alt="Instagram"></a>
+            </div>
+  </div>
+</footer>
+
+<!-- JavaScript -->
+
+    <script src="plans.js"></script>
+
+</body>
+</html>
+>
