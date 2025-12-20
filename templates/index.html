@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serve Bhojya</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="logo-png.png2-removebg-preview.png" alt="Serve भोज्य Logo"></a>
+            <span>Serve भोज्य</span>
+        </div>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="plans.html">Plans</a></li>
+                <li><a href="blogs .html">blog</a></li>
+                <li><a href="support.html">Support</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </header>
+
+    
+    <section class="hero">
+        
+        <h1>अब आपके खाने की चिंता हम करेंगे <div><span>lunch and dinner meals</span></h1></div>
+        <a href="plans.html" class="btn hero-btn">View Plans Pricing</a>
+    </section>
+
+
+    <div id="locationModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Please Enable Location</h2>
+            <p>We need your location to show you the best restaurants near you.</p>
+            <button id="enableLocation" class="btn">Okay</button>
+        </div>
+    </div>
+
+    <div>
+    <div style="text-align: center; margin: 20px 0;">
+        <h2>Serve Bhojya Tiffin Service <span>subscription plans</span> </h2>
+    </div>
+   
+    
+
+    <div id="menu-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5);">
+        <div style="background: rgb(139, 229, 22); padding: 20px; width: 50%; margin: 10% auto; text-align: center;">
+            <h2>Our Menu</h2>
+            <p>Veg Thali, South Indian Thali, etc.</p>
+            <img src="HST+Sample+Menu+23.jpg" alt="Veg Thali Simple" style="width: 100%;">
+            <button onclick="document.getElementById('menu-modal').style.display='none'">Close</button>
+        </div>
+    </div>
+    
+
+    <div class="carousel-container">
+        <div class="carousel">
+            <div class="meal-item">
+                <img src="south-indian-lunch-combo-cooking-for-guest-scaled.jpeg" alt="Veg Thali Simple">
+                <p class="meal-name">Veg Thali Simple</p>
+            </div>
+            <div class="meal-item">
+                <img src="OIP.jpeg" alt="Veg Thali">
+                <p class="meal-name">Healthy Thali</p>
+            </div>
+            <div class="meal-item">
+                <img src="8143492351_9a0a239384_b.jpg" alt="South Indian Thali">
+                <p class="meal-name">South Indian Thali</p>
+            </div>
+        </div>
+    
+        <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+        <button class="next" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+    
+    <div class="dots">
+        <span class="dot" onclick="currentSlide(0)"></span>
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+    </div>
+        <div class="container">
+            <h2>Choose Your <span>Plan</span></h2>
+            <div class="plans">
+                <div class="plan">
+                    <p class="old-price">₹120</p>
+                    <p class="price">₹ 89</p>
+                    <h3>Trial Plan</h3>
+                    <p>Total Thali: 1</p>
+                    <button>Subscribe</button>
+                </div>
+
+                <div class="plan">
+                    <p class="old-price">₹720</p>
+                    <p class="price">₹ 599</p>
+                    <h3>Weekly Plan</h3>
+                    <p>Total Thali: 7</p>
+                    <button>Subscribe</button>
+                </div>
+
+                <div class="plan">
+                    <p class="old-price">₹2499</p>
+                    <p class="price">₹ 1799</p>
+                    <h3>Monthly Plan</h3>
+                    <p>Total Thali: 22</p>
+                    <button>Subscribe</button>
+                </div>
+
+                <div class="plan">
+                    <p class="old-price">₹2999</p>
+                    <p class="price">₹ 2299</p>
+                    <h3>Full Month: One Time</h3>
+                    <p>Total Thali: 28</p>
+                    <button>Subscribe</button>
+                </div>
+
+                <div class="plan">
+                    <p class="old-price">₹5600</p>
+                    <p class="price">₹ 4799</p>
+                    <h3>Monthly - 2 Meal / Day</h3>
+                    <p>Total Thali: 56</p>
+                    <button>Subscribe</button>
+                </div>
+
+                <div class="plan">
+                    <p class="old-price">₹6800</p>
+                    <p class="price">₹ 7099</p>
+                    <h3>One Month - 3 Meal / Day</h3>
+                    <p>Total Thali: 84</p>
+                    <button>Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </section></br>
+    <section class="features-section">
+        <!-- Feature 1 -->
+        <div class="feature">
+            <img src="3photo.webp" alt="New Food Daily">
+            <h3>🥗 New Food daily in our tiffin service</h3>
+            <p>Enjoy a unique variety every single tiffin.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature">
+            <img src="1photo.webp" alt="Customizable Tiffin">
+            <h3>📦 Customizable your tiffin food</h3>
+            <p>Customize your tiffin food to your taste and preferences.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature">
+            <img src="2photo.webp" alt="Hygienic & Reliable">
+            <h3>🌟 Hygienic & Reliable tiffin service</h3>
+            <p>Quality food prepared and delivered with care.</p>
+        </div>
+    </section>
+    <section class="discount-section">
+        <div class="discount-container">
+            <!-- Left Side: Image -->
+            <div class="chef-image">
+                <img src="44vkh.webp" alt="Chef Image">
+            </div>
+
+            <!-- Right Side: Content -->
+            <div class="discount-content">
+                <h2>Get Discount <span>10% OFF</span> On plans in our tiffin service</h2>
+                <p>Enjoy 10% OFF on Your First Order! Sign up now and experience delicious homemade meals with our exclusive tiffin service. Don’t miss out on this delicious deal!</p>
+
+                <div class="features-list">
+                    <div class="feature-item">
+                        <img src="png-transparent-action-plan-computer-icons-business-plan-plan-miscellaneous-search-engine-optimization-plan-thumbnail.png" alt="Icon"> Flexible Plans
+                    </div>
+                    <div class="feature-item">
+                        <img src= "pngtree-big-isolated-motorcycle-vector-colorful-icons-flat-illustrations-of-delivery-by-png-image_7255128.png" alt="Icon"> Plan Tracking
+                    </div>
+                    <div class="feature-item">
+                        <img src="options-icon-27.png" alt="Icon"> Multiple Thali Options
+                    </div>
+                    <div class="feature-item">
+                        <img src="images.png" alt="Icon"> Leave request option
+                    </div>
+                    <div class="feature-item">
+                        <img src="pngtree-bangali-veg-thali-image-png-image_4470183.png" alt="Icon"> Multiple Variety Options
+                    </div>
+                </div>
+
+                <a href="https://wa.me/7509932608" class="whatsapp-btn" target="_blank" style="width: 30px; vertical-align: middle;">
+                    <button>get in touch</button>
+                </a>
+            </div>
+        </div>
+    </section>
+    <section class="support">
+       
+        <div class="contact-form">
+            <h3>Contact Us</h3>
+            <form>
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="tel" placeholder="Phone" required>
+                <input type="text" placeholder="Address" required>
+                <textarea placeholder="Message" required></textarea>
+                <div>
+                <button type="submit">Submit</button></div>
+            </form>
+        </div> 
+        
+
+    </section>
+    <section class="video-section">
+        <h1>subscribe</h1>
+        <video controls width="100%" height="auto">
+            <source src="serve bhojya.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </section>
+    <section class="faq-section">
+        <div class="faq-container">
+          <div class="faq-image">
+            <img src="logo-png.png" alt="Thali">
+          </div>
+          <div class="faq-content">
+            <h2>Frequently Asked Questions</h2>
+            <p>We provide only delicious food, friendly service, and affordable prices.</p>
+      
+            <div class="accordion">
+              <div class="accordion-item">
+                <button class="accordion-header">Do you know  Serve Bhojya tiffin service?</button>
+                <div class="accordion-body">Yes! serve bhojya delivers fresh meals daily with love and care.</div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header">Can I customize my tiffin in service?</button>
+                <div class="accordion-body">Absolutely! You can personalize your meals.</div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header">Is the Veg Thali suitable for vegetarians?</button>
+                <div class="accordion-body">Yes, we have a fully vegetarian menu available.</div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header">Do you offer delivery in tiffin service?</button>
+                <div class="accordion-body">Yes, we deliver across multiple areas daily.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <script>
+ 
+
+</script>
+
+      </section>
+    <section class="testimonials-section">
+        <h2>What Our Customers Says</h2>
+        <div class="testimonial-container">
+            <div class="testimonial-card">
+                <p>"The food is always fresh and delicious! Highly recommend!"</p>
+                <h4>- Ankit Singh</h4>
+            </div>
+            <div class="testimonial-card">
+                <p>"Great service and amazing variety of meals!"</p>
+                <h4>- Rishi verma</h4>
+            </div>
+        </div>
+        <div class="testimonial-card">
+            <p>"I love the customizable options! Perfect for my dietary needs."</p>
+            <h4>- dolly yadav</h4>
+        </div>
+        <div class="testimonial-card">
+            <p>"Best tiffin service I've ever used! Highly recommend!"</p>
+            <h4>- Gajendra singh</h4>
+        </div>
+      
+    <section>
+    <div class="subscribe-section">
+        <h2>Subscribe for updates and offers!</h2>
+        <form class="subscribe-form">
+            <input type="email" placeholder="Your Email">
+            <button type="submit">Subscribe</button>
+        </form>
+    </div>
+    
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Serve Bhojya. All rights reserved.</p>
+                        <h6><a href="https://nihalsportfolio11.netlify.app/"> CREATED BY NIHAL AHIRWAR</a></h6>
+
+            <div class="social-icons">
+                <a href="https://wa.me/918770467623"><img src="download.png" alt="whatsapp"></a>
+                <a href="https://www.google.com/search?q=servebhojya&oq=servebhojya&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIKCAEQABiABBiiBDIHCAIQABjvBTIHCAMQABjvBTIKCAQQABiABBiiBDIHCAUQABjvBdIBCTc1OTBqMGoxNagCCLACAfEFNyExM0bUNNU&sourceid=chrome&ie=UTF-8 "><img src="37106.png" alt="map"></a>
+                <a href="https://www.instagram.com/bhojya_serve877/"><img src="instagram-logo-instagram-icon-transparent-free-png.webp" alt="Instagram"></a>
+            </div>
+        </div>
+    </section>
+   
+
+
+
+    <script src="script.js"></script>
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/stylesplans.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/stylepan.css') }}">
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+<script src="{{ url_for('static', filename='js/plans.js') }}"></script>
+
+<img src="{{ url_for('static', filename='images/logo.png') }}" alt="Logo">
+<img src="{{ url_for('static', filename='images/food.jpg') }}" alt="Food">
+
+
+</body>
+</html>
