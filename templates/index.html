@@ -5,10 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Serve Bhojya</title>
 
-    <!-- CSS must be in <head> and use url_for -->
+    <!-- CSS -->
     <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/stylesplans.css') }}">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/stylepan.css') }}">
+    <!-- Agar blogs ke liye alag CSS hai -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styleblogs.css') }}">
 </head>
 <body>
     <!-- Navbar -->
@@ -31,11 +33,13 @@
         <div class="menu-toggle" onclick="toggleMenu()">☰</div>
     </header>
 
+    <!-- Hero -->
     <section class="hero">
         <h1>अब आपके खाने की चिंता हम करेंगे <div><span>lunch and dinner meals</span></div></h1>
         <a href="{{ url_for('plans') }}" class="btn hero-btn">View Plans Pricing</a>
     </section>
 
+    <!-- Location Modal -->
     <div id="locationModal" class="modal">
         <div class="modal-content">
             <span class="close">&times;</span>
@@ -46,9 +50,10 @@
     </div>
 
     <div style="text-align: center; margin: 20px 0;">
-        <h2>Serve Bhojya Tiffin Service <span>subscription plans</span> </h2>
+        <h2>Serve Bhojya Tiffin Service <span>subscription plans</span></h2>
     </div>
 
+    <!-- Menu Modal -->
     <div id="menu-modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5);">
         <div style="background:rgb(139,229,22); padding:20px; width:50%; margin:10% auto; text-align:center;">
             <h2>Our Menu</h2>
@@ -58,6 +63,7 @@
         </div>
     </div>
 
+    <!-- Carousel -->
     <div class="carousel-container">
         <div class="carousel">
             <div class="meal-item">
@@ -84,14 +90,15 @@
         <span class="dot" onclick="currentSlide(2)"></span>
     </div>
 
+    <!-- Plans (andar ka content tum jaisa rakho waise hi rehne do) -->
     <div class="container">
         <h2>Choose Your <span>Plan</span></h2>
         <div class="plans">
-            <!-- keep your plan cards as they are -->
-            <!-- ... unchanged content ... -->
+            <!-- yahan tumhare plan cards ka existing HTML aa jayega -->
         </div>
     </div>
 
+    <!-- Features -->
     <section class="features-section">
         <div class="feature">
             <img src="{{ url_for('static', filename='images/3photo.webp') }}" alt="New Food Daily">
@@ -112,6 +119,7 @@
         </div>
     </section>
 
+    <!-- Discount section (same, sirf src url_for mein) -->
     <section class="discount-section">
         <div class="discount-container">
             <div class="chef-image">
@@ -120,7 +128,7 @@
 
             <div class="discount-content">
                 <h2>Get Discount <span>10% OFF</span> On plans in our tiffin service</h2>
-                <p>Enjoy 10% OFF on Your First Order! Sign up now and experience delicious homemade meals with our exclusive tiffin service.</p>
+                <p>Enjoy 10% OFF on Your First Order! Sign up now and experience delicious homemade meals.</p>
 
                 <div class="features-list">
                     <div class="feature-item">
@@ -152,8 +160,7 @@
         </div>
     </section>
 
-    <!-- contact, video, FAQ, testimonials, subscribe, footer sections stay same except image/src fixes -->
-
+    <!-- Video -->
     <section class="video-section">
         <h1>subscribe</h1>
         <video controls width="100%" height="auto">
@@ -162,6 +169,7 @@
         </video>
     </section>
 
+    <!-- Footer -->
     <footer>
         <div class="footer-content">
             <p>&copy; 2025 Serve Bhojya. All rights reserved.</p>
@@ -181,7 +189,7 @@
         </div>
     </footer>
 
-    <!-- JS at bottom, using url_for -->
+    <!-- JS -->
     <script src="{{ url_for('static', filename='js/script.js') }}"></script>
     <script src="{{ url_for('static', filename='js/plans.js') }}"></script>
 </body>
