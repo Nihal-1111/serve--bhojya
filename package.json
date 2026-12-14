@@ -1,0 +1,8 @@
+{
+  "name": "serve-bhojya",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@netlify/functions": "^5.0.0"
+  }
+}

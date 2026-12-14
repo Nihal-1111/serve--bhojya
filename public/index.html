@@ -5,28 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Serve Bhojya</title>
 
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/stylesplans.css') }}">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/stylepan.css') }}">
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/styleblogs.css') }}">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/stylesplans.css">
+    <link rel="stylesheet" href="/css/stylepan.css">
+    <link rel="stylesheet" href="/css/styleblogs.css">
 </head>
 
 <body>
     <!-- Navbar -->
     <header>
         <div class="logo">
-            <a href="{{ url_for('home') }}">
-                <img src="{{ url_for('static', filename='images/logo-png.png2-removebg-preview.png') }}" alt="Serve भोज्य Logo">
+            <a href="/">
+                <img src="/images/logo-png.png2-removebg-preview.png" alt="Serve भोज्य Logo">
             </a>
             <span>Serve भोज्य</span>
         </div>
 
         <nav>
             <ul class="nav-links">
-                <li><a href="{{ url_for('home') }}" class="active">Home</a></li>
-                <li><a href="{{ url_for('plans') }}">Plans</a></li>
-                <li><a href="{{ url_for('blogs') }}">Blog</a></li>
-                <li><a href="{{ url_for('support') }}">Support</a></li>
+                <li><a href="/" class="active">Home</a></li>
+                <li><a href="/plans">Plans</a></li>
+                <li><a href="/blogs">Blog</a></li>
+                <li><a href="/support">Support</a></li>
             </ul>
         </nav>
         <div class="menu-toggle" onclick="toggleMenu()">☰</div>
@@ -35,7 +35,7 @@
     <!-- Hero -->
     <section class="hero">
         <h1>अब आपके खाने की चिंता हम करेंगे <div><span>lunch and dinner meals</span></div></h1>
-        <a href="{{ url_for('plans') }}" class="btn hero-btn">View Plans Pricing</a>
+        <a href="/plans" class="btn hero-btn">View Plans Pricing</a>
     </section>
 
     <!-- Location Modal -->
@@ -54,10 +54,10 @@
 
     <!-- Menu Modal -->
     <div id="menu-modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5);">
-        <div style="background:rgb(139,229,22); padding:20px; width:50%; margin:10% auto; text-align:center;">
+        <div style="background:rgb(139,229,22); padding:20px; width:min(90%, 600px); margin:10% auto; max-height:80vh; overflow:auto; text-align:center;">
             <h2>Our Menu</h2>
             <p>Veg Thali, South Indian Thali, etc.</p>
-            <img src="{{ url_for('static', filename='images/HST+Sample+Menu+23.jpg') }}" alt="Veg Thali Simple" style="width:100%;">
+            <img src="/images/indian-hindu-veg-thali-food-platter-consists-variety-veggies-lentils-sweet-dish-snacks-etc-selective-focus_726363-565.avif" alt="Veg Thali Simple" style="width:100%;">
             <button onclick="document.getElementById('menu-modal').style.display='none'">Close</button>
         </div>
     </div>
@@ -66,15 +66,15 @@
     <div class="carousel-container">
         <div class="carousel">
             <div class="meal-item">
-                <img src="{{ url_for('static', filename='images/south-indian-lunch-combo-cooking-for-guest-scaled.jpeg') }}" alt="Veg Thali Simple">
+                <img src="/images/th.jpeg" alt="Veg Thali Simple">
                 <p class="meal-name">Veg Thali Simple</p>
             </div>
             <div class="meal-item">
-                <img src="{{ url_for('static', filename='images/OIP.jpeg') }}" alt="Veg Thali">
+                <img src="/images/OIP.jpeg" alt="Veg Thali">
                 <p class="meal-name">Healthy Thali</p>
             </div>
             <div class="meal-item">
-                <img src="{{ url_for('static', filename='images/8143492351_9a0a239384_b.jpg') }}" alt="South Indian Thali">
+                <img src="/images/8143492351_9a0a239384_b.jpg" alt="South Indian Thali">
                 <p class="meal-name">South Indian Thali</p>
             </div>
         </div>
@@ -89,40 +89,89 @@
         <span class="dot" onclick="currentSlide(2)"></span>
     </div>
 
-    <!-- Plans (andar ka content tum jaisa rakho waise hi rehne do) -->
+    <!-- Plans -->
     <div class="container">
         <h2>Choose Your <span>Plan</span></h2>
         <div class="plans">
-            <!-- yahan tumhare plan cards ka existing HTML aa jayega -->
+
+            <div class="plan">
+                <p class="old-price">₹120</p>
+                <p class="price">₹ 119</p>
+                <h3>Trial Plan</h3>
+                <p>Total Thali: 1</p>
+                <button>Subscribe</button>
+            </div>
+
+            <div class="plan">
+                <p class="old-price">₹720</p>
+                <p class="price">₹ 699</p>
+                <h3>Weekly Plan</h3>
+                <p>Total Thali: 7</p>
+                <button>Subscribe</button>
+            </div>
+
+            <div class="plan">
+                <span class="discount">12% Off</span>
+                <p class="old-price">₹2499</p>
+                <p class="price">₹ 2199</p>
+                <h3>Monthly Plan</h3>
+                <p>Total Thali: 22</p>
+                <button>Subscribe</button>
+            </div>
+
+            <div class="plan">
+                <p class="old-price">₹2999</p>
+                <p class="price">₹ 2799</p>
+                <h3>Full Month: One Time</h3>
+                <p>Total Thali: 28</p>
+                <button>Subscribe</button>
+            </div>
+
+            <div class="plan">
+                <p class="old-price">₹5600</p>
+                <p class="price">₹ 5599</p>
+                <h3>Monthly - 2 Meal / Day</h3>
+                <p>Total Thali: 56</p>
+                <button>Subscribe</button>
+            </div>
+
+            <div class="plan">
+                <p class="old-price">₹6800</p>
+                <p class="price">₹ 8399</p>
+                <h3>One Month - 3 Meal / Day</h3>
+                <p>Total Thali: 84</p>
+                <button>Subscribe</button>
+            </div>
+
         </div>
     </div>
 
     <!-- Features -->
     <section class="features-section">
         <div class="feature">
-            <img src="{{ url_for('static', filename='images/3photo.webp') }}" alt="New Food Daily">
+            <img src="/images/3photo.webp" alt="New Food Daily">
             <h3>🥗 New Food daily in our tiffin service</h3>
             <p>Enjoy a unique variety every single tiffin.</p>
         </div>
 
         <div class="feature">
-            <img src="{{ url_for('static', filename='images/1photo.webp') }}" alt="Customizable Tiffin">
+            <img src="/images/1photo.webp" alt="Customizable Tiffin">
             <h3>📦 Customizable your tiffin food</h3>
             <p>Customize your tiffin food to your taste and preferences.</p>
         </div>
 
         <div class="feature">
-            <img src="{{ url_for('static', filename='images/2photo.webp') }}" alt="Hygienic & Reliable">
+            <img src="/images/2photo.webp" alt="Hygienic & Reliable">
             <h3>🌟 Hygienic & Reliable tiffin service</h3>
             <p>Quality food prepared and delivered with care.</p>
         </div>
     </section>
 
-    <!-- Discount section (same, sirf src url_for mein) -->
+    <!-- Discount section -->
     <section class="discount-section">
         <div class="discount-container">
             <div class="chef-image">
-                <img src="{{ url_for('static', filename='images/44vkh.webp') }}" alt="Chef Image">
+                <img src="/images/44vkh.webp" alt="Chef Image">
             </div>
 
             <div class="discount-content">
@@ -131,42 +180,42 @@
 
                 <div class="features-list">
                     <div class="feature-item">
-                        <img src="{{ url_for('static', filename='images/png-transparent-action-plan-computer-icons-business-plan-plan-miscellaneous-search-engine-optimization-plan-thumbnail.png') }}" alt="Icon">
+                        <img src="/images/png-transparent-action-plan-computer-icons-business-plan-plan-miscellaneous-search-engine-optimization-plan-thumbnail.png" alt="Icon">
                         Flexible Plans
                     </div>
                     <div class="feature-item">
-                        <img src="{{ url_for('static', filename='images/pngtree-big-isolated-motorcycle-vector-colorful-icons-flat-illustrations-of-delivery-by-png-image_7255128.png') }}" alt="Icon">
+                        <img src="/images/pngtree-big-isolated-motorcycle-vector-colorful-icons-flat-illustrations-of-delivery-by-png-image_7255128.png" alt="Icon">
                         Plan Tracking
                     </div>
                     <div class="feature-item">
-                        <img src="{{ url_for('static', filename='images/options-icon-27.png') }}" alt="Icon">
+                        <img src="/images/options-icon-27.png" alt="Icon">
                         Multiple Thali Options
                     </div>
                     <div class="feature-item">
-                        <img src="{{ url_for('static', filename='images/images.png') }}" alt="Icon">
+                        <img src="/images/1000_F_869389800_Ul7LcoJn1yTCFy2BH8SH9dDujZECrvTo.jpg" alt="Icon">
                         Leave request option
                     </div>
                     <div class="feature-item">
-                        <img src="{{ url_for('static', filename='images/pngtree-bangali-veg-thali-image-png-image_4470183.png') }}" alt="Icon">
+                        <img src="/images/pngtree-bangali-veg-thali-image-png-image_4470183.png" alt="Icon">
                         Multiple Variety Options
                     </div>
                 </div>
 
-                <a href="https://wa.me/7509932608" class="whatsapp-btn" target="_blank">
+                <a href="https://wa.me/917509932608" class="whatsapp-btn" target="_blank">
                     <button>get in touch</button>
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- Video -->
-    <section class="video-section">
-        <h1>subscribe</h1>
-        <video controls width="100%" height="auto">
-            <source src="{{ url_for('static', filename='serve bhojya.mp4') }}" type="video/mp4">
-            Your browser does not support the video tag.
-        </video>
-    </section>
+    <!-- Subscribe -->
+    <div class="subscribe-section">
+        <h2>Subscribe for updates and offers!</h2>
+        <form class="subscribe-form">
+            <input type="email" name="email" placeholder="Your Email" required />
+            <button type="submit">Subscribe</button>
+        </form>
+    </div>
 
     <!-- Footer -->
     <footer>
@@ -176,20 +225,19 @@
 
             <div class="social-icons">
                 <a href="https://wa.me/918770467623">
-                    <img src="{{ url_for('static', filename='images/download.png') }}" alt="whatsapp">
+                    <img src="/images/download.png" alt="whatsapp">
                 </a>
                 <a href="https://www.google.com/search?q=servebhojya">
-                    <img src="{{ url_for('static', filename='images/37106.png') }}" alt="map">
+                    <img src="/images/37106.png" alt="map">
                 </a>
                 <a href="https://www.instagram.com/bhojya_serve877/">
-                    <img src="{{ url_for('static', filename='images/instagram-logo-instagram-icon-transparent-free-png.webp') }}" alt="Instagram">
+                    <img src="/images/instagram-logo-instagram-icon-transparent-free-png.webp" alt="Instagram">
                 </a>
             </div>
         </div>
     </footer>
 
     <!-- JS -->
-    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
-    <script src="{{ url_for('static', filename='js/plans.js') }}"></script>
+    <script src="/js/script.js"></script>
 </body>
 </html>

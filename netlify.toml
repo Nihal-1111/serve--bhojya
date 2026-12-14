@@ -1,0 +1,17 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+# Clean URLs used in the navigation
+[[redirects]]
+  from = "/plans"
+  to = "/plans.html"
+  status = 200
+[[redirects]]
+  from = "/blogs"
+  to = "/blogs.html"
+  status = 200
+[[redirects]]
+  from = "/support"
+  to = "/support.html"
+  status = 200

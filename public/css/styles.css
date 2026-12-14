@@ -754,3 +754,25 @@ footer {
     vertical-align: middle;
 }
 
+
+/* Plan request + callback modal forms */
+.plan-modal form,
+#callbackModal form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+.plan-modal input,
+#callbackModal input,
+#callbackModal textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+.plan button[disabled],
+form button[disabled] {
+    opacity: 0.6;
+    cursor: wait;
+}
