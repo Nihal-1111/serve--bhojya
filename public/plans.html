@@ -4,24 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Serve bhojya Plans</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
-<link rel="stylesheet" href="{{ url_for('static', filename='css/stylesplans.css') }}">
-<link rel="stylesheet" href="{{ url_for('static', filename='css/stylepan.css') }}">
-<link rel="stylesheet" href="{{ url_for('static', filename='css/styleblogs.css') }}">
+  <link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/css/stylesplans.css">
+<link rel="stylesheet" href="/css/stylepan.css">
+<link rel="stylesheet" href="/css/styleblogs.css">
 
 </head>
 <body><header>
-    <div class="logo"><a href="index.html"></a>
-            <a href="index.html"><img src="logo-png.png2-removebg-preview.png" alt="Serve भोज्य Logo"></a>
+    <div class="logo">
+            <a href="/"><img src="/images/logo-png.png2-removebg-preview.png" alt="Serve भोज्य Logo"></a>
         <span>Serve भोज्य</span>
     </div>
 
     <nav>
         <ul class="nav-links">
-            <li><a href="index.html" >Home</a></li>
-            <li><a href="#"class="active">Plans</a></li>
-            <li><a href="blogs .html">Blog</a></li>
-            <li><a href="support.html">Support</a></li>
+            <li><a href="/" >Home</a></li>
+            <li><a href="/plans" class="active">Plans</a></li>
+            <li><a href="/blogs">Blog</a></li>
+            <li><a href="/support">Support</a></li>
         </ul>
     </nav>
 
@@ -31,17 +31,17 @@
     <section class="plans-section">
         <h2><span class="highlight">Plans</span> That <span class="highlight-red">Always</span> Make You Fall In <span class="highlight-red">Love</span></h2>
         <h1> Subscription Plans</h1>
-    <button onclick="document.getElementById('menu-modal').style.display='block'" class="menu-button" color="wh" style="background-color: #e6900e; color: rgb(32, 9, 9); padding: 10px 20px; border: none; cursor: pointer; border-radius: 12px;">
+    <button onclick="document.getElementById('menu-modal').style.display='block'" class="menu-button" style="background-color: #e6900e; color: rgb(32, 9, 9); padding: 10px 20px; border: none; cursor: pointer; border-radius: 12px;">
 
         Check Menu
     </button>
     
     <!-- Modal -->
     <div id="menu-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5);">
-        <div style="background: white; padding: 20px; width: 50%; margin: 10% auto; text-align: center;">
+        <div style="background: white; padding: 20px; width: min(90%, 600px); margin: 10% auto; max-height: 80vh; overflow:auto; text-align: center;">
             <h2>Our Menu</h2>
             <p>Veg Thali, South Indian Thali, etc.</p>
-            <img src="logo-png.png" alt="Veg Thali Simple" style="width: 100%;">
+            <img src="/images/indian-hindu-veg-thali-food-platter-consists-variety-veggies-lentils-sweet-dish-snacks-etc-selective-focus_726363-565.avif" alt="Veg Thali Simple" style="width: 100%;">
             <button onclick="document.getElementById('menu-modal').style.display='none'">Close</button>
         </div>
     </div>
@@ -50,11 +50,11 @@
 
         <div class="meal-plans">
             <div class="meal-card">
-                <img src="indian-vegetarian-lunch-box-tiffin-made-up-stainless-steel-office-workplace-includes-dal-fry-bhindi-masala-rice-with-chapati-salad_466689-2578.avif" alt="Regular Meal">
+                <img src="/images/indian-vegetarian-lunch-box-tiffin-made-up-stainless-steel-office-workplace-includes-dal-fry-bhindi-masala-rice-with-chapati-salad_466689-2578.avif" alt="Regular Meal">
                 <p>Regular Meal 🥗</p>
             </div>
             <div class="meal-card">
-                <img src="south-indian-lunch-combo-cooking-for-guest-scaled.jpeg" alt="Healthy Meal">
+                <img src="/images/th.jpeg" alt="Healthy Meal">
                 <p>Healthy Meal 🥦</p>
             </div>
         </div>
@@ -64,19 +64,19 @@
 
         <div class="meal-scroll">
             <div class="meal-item">
-                <img src="indian-hindu-veg-thali-food-platter-consists-variety-veggies-lentils-sweet-dish-snacks-etc-selective-focus_726363-565.avif" alt="Veg Thali">
+                <img src="/images/indian-hindu-veg-thali-food-platter-consists-variety-veggies-lentils-sweet-dish-snacks-etc-selective-focus_726363-565.avif" alt="Veg Thali">
                 <p>Veg Thali Simple</p>
             </div>
             <div class="meal-item">
-                <img src="istockphoto-848643264-612x612.jpg" alt="Puri Sabji Thali">
+                <img src="/images/poori-puri-recipe.jpg" alt="Puri Sabji Thali">
                 <p>Puri Sabji Thali</p>
             </div>
             <div class="meal-item">
-                <img src="ai-generated-rice-with-chicken-and-vegetables-plate-of-indian-curry-on-transparent-background-image-png.webp" alt="Rice Thali">
+                <img src="/images/OIP (3).jpeg" alt="Rice Thali">
                 <p>Rice Thali</p>
             </div>
             <div class="meal-item">
-                <img src="OIP (5).jpeg" alt="Irice">
+                <img src="/images/OIP (5).jpeg" alt="Irice">
                 <p> Normal Thali</p>
             </div>
         </div>
@@ -85,20 +85,20 @@
         <p>We provide a variety of meals to suit your taste and dietary needs.</p>
         <div class="meal-scroll">
             <div class="meal-item">
-                <img src="OIP (4).jpeg" alt="Veg Thali Simple">
+                <img src="/images/OIP (4).jpeg" alt="Veg Thali Simple">
                 <p>Maharani Thali</p>
             </div>
             <div class="meal-item">
-                <img src="OIP (2).jpeg" alt="Puri Sabji Thali">
+                <img src="/images/OIP (2).jpeg" alt="Puri Sabji Thali">
                 <p>Rajma Thali</p>
             </div>
             <div class="meal-item">
-                <img src="OIP (6).jpeg"Rice Thali">
+                <img src="/images/OIP (6).jpeg" alt="Kadi chawal Thali">
                 <p>Kadi chawal Thali</p>
 
             </div>
             <div class="meal-item">
-                <img src="OIP.jpeg" alt="Indian Thali">
+                <img src="/images/OIP.jpeg" alt="Indian Thali">
                 <p>Indian Thali</p>
             </div>
             </div>
@@ -150,7 +150,7 @@
             </div>
 
             <div class="plan">
-                <p class="old-price">₹6800</p>
+                <p class="old-price">₹8400</p>
                 <p class="price">₹ 8399</p>
                 <h3>One Month - 3 Meal / Day</h3>
                 <p>Total Thali: 84</p>
@@ -167,14 +167,13 @@
     <p>&copy; 2025 Serve Bhojya. All rights reserved.</p>
     <h6><a href="https://nihalsportfolio11.netlify.app/">CREATED BY NIHAL AHIRWAR</a></h6>
     <div class="social-icons">
-                <a href="https://wa.me/918770467623"><img src="download.png" alt="whatsapp"></a>
-                <a href="https://www.google.com/search?q=servebhojya&oq=servebhojya&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIKCAEQABiABBiiBDIHCAIQABjvBTIHCAMQABjvBTIKCAQQABiABBiiBDIHCAUQABjvBdIBCTc1OTBqMGoxNagCCLACAfEFNyExM0bUNNU&sourceid=chrome&ie=UTF-8 "><img src="37106.png" alt="map"></a>
-                <a href="https://www.instagram.com/bhojya_serve877/"><img src="instagram-logo-instagram-icon-transparent-free-png.webp" alt="Instagram"></a>
+                <a href="https://wa.me/918770467623"><img src="/images/download.png" alt="whatsapp"></a>
+                <a href="https://www.google.com/search?q=servebhojya&oq=servebhojya&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIKCAEQABiABBiiBDIHCAIQABjvBTIHCAMQABjvBTIKCAQQABiABBiiBDIHCAUQABjvBdIBCTc1OTBqMGoxNagCCLACAfEFNyExM0bUNNU&sourceid=chrome&ie=UTF-8 "><img src="/images/37106.png" alt="map"></a>
+                <a href="https://www.instagram.com/bhojya_serve877/"><img src="/images/instagram-logo-instagram-icon-transparent-free-png.webp" alt="Instagram"></a>
             </div>
   </div>
 </footer>
-   </section>
-    <script src="script.js"></script>
+    <script src="/js/script.js"></script>
 
 </body>
 </html>

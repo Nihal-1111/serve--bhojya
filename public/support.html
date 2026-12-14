@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Support - Serve Bhojya</title>
- <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
-<link rel="stylesheet" href="{{ url_for('static', filename='css/stylesplans.css') }}">
-<link rel="stylesheet" href="{{ url_for('static', filename='css/stylepan.css') }}">
-<link rel="stylesheet" href="{{ url_for('static', filename='css/styleblogs.css') }}">
+ <link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/css/stylesplans.css">
+<link rel="stylesheet" href="/css/stylepan.css">
+<link rel="stylesheet" href="/css/styleblogs.css">
 
 </head>
 <body>
@@ -15,15 +15,15 @@
 <!-- Navbar -->
 <header>
   <div class="logo">
-            <a href="index.html"><img src="logo-png.png2-removebg-preview.png" alt="Serve भोज्य Logo"></a>
+            <a href="/"><img src="/images/logo-png.png2-removebg-preview.png" alt="Serve भोज्य Logo"></a>
     <span>Serve भोज्य</span>
   </div>
   <nav>
     <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="plans.html">Plans</a></li>
-      <li><a href="blogs.html">Blog</a></li>
-      <li><a href="#" class="active">Support</a></li>
+      <li><a href="/">Home</a></li>
+      <li><a href="/plans">Plans</a></li>
+      <li><a href="/blogs">Blog</a></li>
+      <li><a href="/support" class="active">Support</a></li>
     </ul>
   </nav>
   <div class="menu-toggle" onclick="toggleMenu()">☰</div>
@@ -35,7 +35,7 @@
     <h2>Get in touch today</h2>
     <p>Say goodbye to the hassle of keeping paper receipts and cards for attendance! With our app, you can easily mark your attendance at your favorite restaurant every time you dine and earn rewards for being a loyal customer.</p>
     <p>Email: <a href="mailto:Kaalservebhojya@gmail.com">Kaalservebhojya@gmail.com</a></p>
-    <p>Phone: <a href="tel:+918770467623,919691590165">+91 </a>8770467623,919691590165</p>
+    <p>Phone: <a href="tel:+918770467623">+91 8770467623</a>, <a href="tel:+919691590165">+91 9691590165</a></p>
     <p>Address: CRL Hieght Damkheda</p>
     <p>Follow us on social media for updates and offers!</p>
     <p>Facebook | Instagram | Twitter</p>
@@ -43,14 +43,14 @@
   </div>
 
   <!-- Callback Modal -->
-  <div class="modal" id="callbackModal">
+  <div class="modal" id="callbackModal" style="display:none">
     <div class="modal-content">
       <span class="close-btn" onclick="closeModal()">&times;</span>
       <h2>Request a Callback</h2>
       <form id="callbackForm">
         <input type="text" id="callbackName" placeholder="Your Name" required />
         <input type="tel" id="callbackPhone" placeholder="Phone Number" required />
-        <textarea id="callbackMessage" placeholder="Preferred time or message..." required></textarea>
+        <textarea id="callbackMessage" placeholder="Preferred time or message..."></textarea>
         <button type="submit">Send Request</button>
       </form>
     </div>
@@ -86,16 +86,16 @@
                             <h6><a href="https://nihalsportfolio11.netlify.app/"> CREATED BY NIHAL AHIRWAR</a></h6>
 
   <div class="social-icons">
-                <a href="https://wa.me/918770467623"><img src="download.png" alt="whatsapp"></a>
-                <a href="https://www.google.com/search?q=servebhojya&oq=servebhojya&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIKCAEQABiABBiiBDIHCAIQABjvBTIHCAMQABjvBTIKCAQQABiABBiiBDIHCAUQABjvBdIBCTc1OTBqMGoxNagCCLACAfEFNyExM0bUNNU&sourceid=chrome&ie=UTF-8 "><img src="37106.png" alt="map"></a>
-                <a href="https://www.instagram.com/bhojya_serve877/"><img src="instagram-logo-instagram-icon-transparent-free-png.webp" alt="Instagram"></a>
+                <a href="https://wa.me/918770467623"><img src="/images/download.png" alt="whatsapp"></a>
+                <a href="https://www.google.com/search?q=servebhojya&oq=servebhojya&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIKCAEQABiABBiiBDIHCAIQABjvBTIHCAMQABjvBTIKCAQQABiABBiiBDIHCAUQABjvBdIBCTc1OTBqMGoxNagCCLACAfEFNyExM0bUNNU&sourceid=chrome&ie=UTF-8 "><img src="/images/37106.png" alt="map"></a>
+                <a href="https://www.instagram.com/bhojya_serve877/"><img src="/images/instagram-logo-instagram-icon-transparent-free-png.webp" alt="Instagram"></a>
             </div>
   </div>
 </footer>
 
 <!-- JavaScript -->
 
-    <script src="plans.js"></script>
+    <script src="/js/script.js"></script>
 
 </body>
 </html>
